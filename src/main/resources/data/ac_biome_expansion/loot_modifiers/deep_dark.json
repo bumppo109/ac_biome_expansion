@@ -1,0 +1,12 @@
+{
+  "type": "ac_biome_expansion:compat_cave_tablet",
+  "biome": "minecraft:deep_dark",
+  "replace": false,
+  "chance": 0.9,
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/ruined_portal"
+    }
+  ]
+}
